@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover Colombo | Attractions</title>
+    <meta name="description" content="Explore six famous attractions in Colombo, search by name, filter by category and save your favourite places.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="data:,">
+</head>
+<body>
+    <header>
+        <h1>Discover Colombo</h1>
+        <p>Explore the Heart of Sri Lanka</p>
+    </header>
+
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="main-nav" hidden>☰ Menu</button>
+
+<nav id="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="attractions.html">Attractions</a>
+        <a href="favourites.html">Favourites (<span id="favourites-count">0</span>)</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <main>
+        <h2>Explore Colombo's Attractions</h2>
+        <label for="search-attractions">Search attractions:</label>
+        <input type="search" id="search-attractions"
+        placeholder="Search attractions..."
+        aria-label="Search attractions">
+    <label for="category-filter">Filter by category:</label>
+
+<select id="category-filter">
+    <option value="all">All Categories</option>
+    <option value="Religion & Culture">Religion & Culture</option>
+    <option value="Modern Landmark">Modern Landmark</option>
+    <option value="Nature & Leisure">Nature & Leisure</option>
+    <option value="Shopping & Culture">Shopping & Culture</option>
+</select>
+
+
+        <p>Discover six wonderful places to visit in Colombo.</p>
+
+<section>
+            <h3>Gangaramaya Temple</h3>
+            <img src="media/gangaramaya-temple.jpg"
+     alt="Gangaramaya Temple in Colombo"
+     onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1742281998882-c54713cb643f?w=1200&q=80';">
+            <p>Category: Religion & Culture</p>
+            <p>Location: Colombo 02</p>
+            <p>A famous Buddhist temple known for its architecture and cultural heritage.</p>
+            <button type="button">Add to Favourites</button>
+            <button type="button" class="details-button">View Details</button>
+            <p class="extra-details" hidden>
+             Gangaramaya Temple is near Beira Lake and is known for its Buddhist art, statues and museum.
+            </p>
+
+
+</section>
+
+<section>
+            <h3>Sri Kailawasanathan Temple</h3>
+            <img src="media/hindu-temple.jpg"
+            alt="Sri Kailawasanathan Hindu Temple in Colombo"
+onerror="this.onerror=null; this.src='https://upload.wikimedia.org/wikipedia/commons/0/05/Colombo_-_Temple_of_Sri_Kailawasanathan_Swami_Devasthanam_%283%29.jpg';">    
+            <p>Category: Religion & Culture</p>
+            <p>Location: Colombo 02</p>
+            <p>A beautiful Hindu temple with colourful traditional architecture.</p>
+            <button type="button">Add to Favourites</button>
+            <button type="button" class="details-button">View Details</button>
+            <p class="extra-details" hidden>
+            Sri Kailawasanathan Temple is one of Colombo's historic Hindu temples, known for its detailed sculptures and colourful architecture.
+            </p>
+
+</section>
+
+<section>
+            <h3>Galle Face Green</h3>
+            <img src="media/galle-face-green.jpg"
+    alt="Galle Face Green in Colombo"
+onerror="this.onerror=null; this.src='https://upload.wikimedia.org/wikipedia/commons/f/f1/Galle_Face_Green_%2844285486142%29.jpg';"> 
+            <p>Category: Nature & Leisure</p>
+            <p>Location: Galle Face</p>
+            <p>A popular seaside promenade for relaxing and enjoying the sunset.</p>
+            <button type="button">Add to Favourites</button>
+            <button type="button" class="details-button">View Details</button>
+            <p class="extra-details" hidden>
+            Galle Face Green is a popular seaside promenade in Colombo where visitors enjoy ocean views, street food, kite flying and sunsets.
+            </p>
+
+</section>
+
+<section>
+            <h3>Pettah Market</h3>
+            <img src="media/pettah-market.jpg"
+     alt="Busy shopping street in Pettah Market, Colombo"
+onerror="this.onerror=null; this.src='https://cdn.pixabay.com/photo/2019/10/08/09/39/busy-street-4534538_1280.jpg';">
+            <p>Category: Shopping & Culture</p>
+            <p>Location: Pettah</p>
+            <p>A lively market area filled with shops, local products and street life.</p>
+            <button type="button">Add to Favourites</button>
+            <button type="button" class="details-button">View Details</button>
+            <p class="extra-details" hidden>
+            Pettah Market is one of Colombo's busiest shopping areas, famous for its colourful streets, local shops, clothing and fresh produce.
+            </p>
+
+</section>
+
+<section>
+            <h3>Jami Ul-Alfar Mosque (Red Mosque)</h3>
+            <img src="media/red-mosque.jpg"
+            alt="Red and white Jami Ul-Alfar Mosque in Colombo"
+onerror="this.onerror=null; this.src='https://images.pexels.com/photos/39637547/pexels-photo-39637547.jpeg';">     
+            <p>Category: Religion & Culture</p>
+            <p>Location: Pettah</p>
+            <p>A historic mosque famous for its striking red-and-white architecture.</p>
+            <button type="button">Add to Favourites</button>
+            <button type="button" class="details-button">View Details</button>
+            <p class="extra-details" hidden>
+            Jami Ul-Alfar Mosque is a famous landmark in Pettah, known for its distinctive red-and-white striped architecture.
+            </p>
+
+</section>
+
+<section>
+            <h3>Colombo Lotus Tower</h3>
+            <img src="media/lotus-tower.jpg"
+    alt="Colombo Lotus Tower against a blue sky"
+onerror="this.onerror=null; this.src='https://cdn.pixabay.com/photo/2020/04/19/06/13/sri-lanka-5061995_1280.jpg';"> 
+            <p>Category: Modern Landmark</p>
+            <p>Location: Colombo 10</p>
+            <p>An iconic tower offering panoramic views of the city.</p>
+            <button type="button">Add to Favourites</button>
+            <button type="button" class="details-button">View Details</button>
+            <p class="extra-details" hidden>
+            Colombo Lotus Tower is one of Sri Lanka's tallest landmarks, offering panoramic city views and visitor attractions.
+            </p>
+
+</section>
+    </main>
+
+    <footer>
+    <p>&copy; 2026 Discover Colombo | Designed and Developed by Subashini Selvaratnam. All Rights Reserved.</p>    
+    </footer>
+
+   <script src="js/script.js"></script> 
+</body>
+</html>
