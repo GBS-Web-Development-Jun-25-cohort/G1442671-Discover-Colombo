@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover Colombo | Home</title>
+    <meta name="description" content="Discover Colombo, Sri Lanka. Explore famous attractions, cultural landmarks and save your favourite places.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="data:,">
+</head>
+<body>
+
+    <header>
+        <h1>Discover Colombo</h1>
+        <p>Explore the Heart of Sri Lanka</p>
+    </header>
+
+<button type="button" class="menu-toggle" aria-expanded="false" aria-controls="main-nav">☰ Menu</button>
+<nav id="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="attractions.html">Attractions</a>
+        <a href="favourites.html">Favourites</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+ <div class="colour-picker">
+    <span>Choose background colour:</span>
+    <button type="button" id="red-theme">Red</button>
+    <button type="button" id="green-theme">Green</button>
+    <button type="button" id="blue-theme">Blue</button>
+    <button type="button" id="default-theme">Default</button>
+ </div>
+
+    <main>
+        <section>
+            <h2>Welcome to Colombo!</h2>
+            <p>
+                Discover the beauty, culture, history and
+                exciting attractions of Colombo, Sri Lanka.
+            </p>
+            <a href="attractions.html">Explore Attractions</a>
+<h3>A Glimpse of Colombo</h3>
+
+<div id="video-cover" class="video-cover">
+
+    <div class="photo-collage">
+        <img src="media/gangaramaya-temple-thumb.webp" width="320" height="240" decoding="async" alt="Gangaramaya Temple">
+        <img src="media/red-mosque-thumb.webp" width="320" height="240" decoding="async" alt="Red Mosque">
+        <img src="media/hindu-temple-thumb.webp" width="320" height="240" decoding="async" alt="Hindu Temple">
+        <img src="media/lotus-tower-thumb.webp" width="320" height="240" decoding="async" alt="Lotus Tower">
+        <img src="media/galle-face-green-thumb.webp" width="320" height="240" decoding="async" alt="Galle Face Green">
+        <img src="media/pettah-market-thumb.webp" width="320" height="240" decoding="async" alt="Pettah Market">
+        <img src="media/seema-malaka-thumb.webp" width="320" height="240" decoding="async" alt="Seema Malaka">
+        <img src="media/independence-hall-thumb.webp" width="320" height="240" decoding="async" alt="Independence Hall">
+        <img src="media/old-parliament-building-thumb.webp" width="320" height="240" decoding="async" alt="Old Parliament">
+        <img src="media/national-museum-thumb.webp" width="320" height="240" decoding="async" alt="National Museum">
+        <img src="media/lighthouse-thumb.webp" width="320" height="240" decoding="async" alt="Colombo Lighthouse">
+        <img src="media/town-hall-thumb.webp" width="320" height="240" decoding="async" alt="Town Hall">
+    </div>
+
+    <button type="button" id="play-intro">
+        ▶ Watch Video
+    </button>
+
+</div>
+
+<video id="colombo-video" controls preload="none" width="100%" hidden>
+    <source src="media/colombo-intro.mp4" type="video/mp4">
+    Your browser does not support video playback.
+</video>
+  <p>
+    Video by Oshada Geeth (OGEE) -
+    <a href="https://www.pexels.com/video/colombo-sri-lanka-drone-view-18993626/"
+       target="_blank" rel="noopener noreferrer">
+        View original video on Pexels
+    </a>
+</p>          
+        </section>
+    <section class="landmark-slideshow">
+    <h2>Discover Colombo's Landmarks</h2>
+
+    <img id="landmark-image"
+         src="media/seema-malaka-home.webp"
+         loading="lazy" decoding="async"
+         alt="Seema Malaka Temple on Beira Lake">
+
+    <h3 id="landmark-name">Seema Malaka Temple</h3>
+
+    <a id="landmark-location"
+       href="https://www.google.com/maps/search/?api=1&query=Seema+Malaka+Colombo"
+       target="_blank" rel="noopener">
+        View Location
+    </a>
+
+    <div class="slideshow-controls">
+        <button type="button" id="next-image">Next</button>
+        <button type="button" id="start-slideshow">Start</button>
+        <button type="button" id="stop-slideshow">Stop</button>
+    </div>
+</section>    
+<section class="featured-attractions">
+    <h2>Featured Attractions</h2>
+
+    <div class="featured-grid">
+
+        <article>
+            <h3>Gangaramaya Temple</h3>
+            <img src="media/gangaramaya-temple-home.webp" loading="lazy" decoding="async"
+                 alt="Gangaramaya Buddhist Temple in Colombo">
+            <p>Explore one of Colombo's famous Buddhist temples.</p>
+        </article>
+
+        <article>
+            <h3>Galle Face Green</h3>
+<img src="media/galle-face-green-home.webp" loading="lazy" decoding="async"
+     alt="Galle Face Green seaside promenade">
+<p>Enjoy the beautiful coastline and sunset views.</p>
+        </article>
+
+    </div>
+
+    <a href="attractions.html">View All Attractions</a>
+</section>
+    </main>
+
+    <footer>
+    <p>&copy; 2026 Discover Colombo | Designed and Developed by Subashini Selvaratnam. All Rights Reserved.</p>    
+    </footer>
+<script src="js/script.js" defer></script>    
+
+</body>
+</html>
