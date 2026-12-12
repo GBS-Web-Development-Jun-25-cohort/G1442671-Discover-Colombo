@@ -223,11 +223,7 @@ image: "media/town-hall.jpg",
 onlineImage: "https://upload.wikimedia.org/wikipedia/commons/1/10/UG-LK_Photowalk_-_Town_Hall_-_2017-03-09.jpg"            
         }
     ];
-    // Preload landmark images
-landmarks.forEach(function(landmark) {
-    const image = new Image();
-    image.src = landmark.image;
-});
+    
 
     let currentIndex = 0;
     let slideshowTimer = null;
@@ -279,7 +275,15 @@ newImage.src = landmark.image;
             slideshowTimer = null;
         });
 
-    showLandmark();
+    // The first landmark is already displayed by the HTML.
+    // Only retry with the original image if the initial image fails.
+    landmarkImage.addEventListener("error", function initialImageFallback() {
+        landmarkImage.removeEventListener("error", initialImageFallback);
+        if (currentIndex === 0) showLandmark();
+    });
+    if (landmarkImage.complete && landmarkImage.naturalWidth === 0) {
+        showLandmark();
+    }
 }
 // Play Colombo introduction video
 const playIntro = document.getElementById("play-intro");
